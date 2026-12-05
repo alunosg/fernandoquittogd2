@@ -62,7 +62,7 @@ public class PlayerController : MonoBehaviour
     {
         Vector2 lookInput = context.ReadValue<Vector2>();
 
-        cannonRotation.y += lookInput.x * rotationSpeed.y * Time.deltaTime;
+        cannonRotation.y -= lookInput.x * rotationSpeed.y * Time.deltaTime;
         cannonRotation.x += lookInput.y * rotationSpeed.x * Time.deltaTime;
 
         cannonRotation.x = Mathf.Clamp(cannonRotation.x, minRotationX, maxRotationX);
